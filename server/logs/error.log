@@ -1,0 +1,63 @@
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+GET /api/wedding error: Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'option, message, created_at FROM rsvps WHERE wedding_id = 1 ORDER BY created_at ' at line 1
+    at PromisePool.query (D:\project\wedding\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at file:///D:/project/wedding/server/index.js:31:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+POST /api/wedding error: Error: Column 'wedding_date' cannot be null
+    at PromisePoolConnection.query (D:\project\wedding\node_modules\mysql2\lib\promise\connection.js:29:22)
+    at file:///D:/project/wedding/server/index.js:72:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+POST /api/wedding error: Error: Column 'wedding_date' cannot be null
+    at PromisePoolConnection.query (D:\project\wedding\node_modules\mysql2\lib\promise\connection.js:29:22)
+    at file:///D:/project/wedding/server/index.js:72:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+POST /api/wedding error: Error: Column 'hero_subtitle' cannot be null
+    at PromisePoolConnection.query (D:\project\wedding\node_modules\mysql2\lib\promise\connection.js:29:22)
+    at file:///D:/project/wedding/server/index.js:72:18
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-03-25T10:06:36.054Z ::1 "POST /api/wedding" ERROR PayloadTooLargeError: request entity too large
+    at readStream (D:\project\wedding\node_modules\raw-body\index.js:163:17)
+    at getRawBody (D:\project\wedding\node_modules\raw-body\index.js:116:12)
+    at read (D:\project\wedding\node_modules\body-parser\lib\read.js:79:3)
+    at jsonParser (D:\project\wedding\node_modules\body-parser\lib\types\json.js:138:5)
+    at Layer.handle [as handle_request] (D:\project\wedding\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\project\wedding\node_modules\express\lib\router\index.js:328:13)
+    at D:\project\wedding\node_modules\express\lib\router\index.js:286:9
+    at router.process_params (D:\project\wedding\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\project\wedding\node_modules\express\lib\router\index.js:280:10)
+    at cors (D:\project\wedding\node_modules\cors\lib\index.js:188:7)
